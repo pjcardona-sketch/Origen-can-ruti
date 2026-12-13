@@ -1,4 +1,5 @@
 # Qui és qui a Can Ruti, de 1553 a 1983
+[![DOI](https://zenodo.org/badge/github/1495275917.svg)](https://doi.org/10.5281/zenodo.25162485)
 
 Visualització interactiva de les persones que surten al llibre *Can Ruti. L'origen de l'Hospital Germans Trias i Pujol*, de Pere-Joan Cardona Iglesias, i de les relacions que el text descriu entre elles.
 
